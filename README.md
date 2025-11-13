@@ -21,7 +21,7 @@ As a **member of the backend and data team**, my specific contributions were:
 * **Database Design:** I designed the complete relational schema for our **MySQL** database.
 * **Data Cleaning:** I was co-responsible for cleaning and normalizing the initial 3-million-entry Kaggle dataset.
 * **Data Ingestion Pipeline:** I finalized the live data scraper and **automated it with a cronjob**, correctly configuring the virtual environment path to run the Python scripts daily.
-* **Backend API Layer:** I wrote the Python functions in `official_query.py` that served as the interface between the Flask server and the MySQL database, handling all data query logic.
+* **Backend API Layer:** I wrote Python functions in `official_query.py`. This code served as the **data API layer**, which was called by the Flask server to handle all SQL query logic.
 * **Advanced SQL:** I co-developed the prediction-optimization query that used **SQL window functions (`ROW_NUMBER()`, `OVER()`)** to filter the outer 20% of data, which dramatically improved prediction accuracy.
 
 ---
